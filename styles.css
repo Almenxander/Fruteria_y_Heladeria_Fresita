@@ -13,9 +13,6 @@ span {display: flex;
   font-size: 80%;
   color: #ffd900; 
   text-shadow: 
-    -2px -2px 0 #020202,  /* Contorno superior izquierda */
-    2px -2px 0 #080403,   /* Contorno superior derecha */
-    -2px 2px 0 #0b0a0a,   /* Contorno inferior izquierda */
     2px 2px 0 #000000,    /* Contorno inferior derecha */
     5px 5px 8px rgba(0, 0, 0, 0.974); /* Sombra para el efecto de relieve */
 
