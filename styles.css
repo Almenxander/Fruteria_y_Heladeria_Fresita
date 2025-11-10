@@ -1,3 +1,4 @@
+
 #imgLogo {
     max-width: 150px;
     border-radius: 100%;
@@ -5,13 +6,13 @@
 
 
 nav{
-    background-color: #4ca53c;
+    background-color: #e32222;
 }
 span {display: flex;
     justify-content: center;
   font-family:  cursive; 
   font-size: 80%;
-  color: #ffd900; 
+  color: #f2ff03; 
   text-shadow: 
     2px 2px 0 #000000,    /* Contorno inferior derecha */
     5px 5px 8px rgba(0, 0, 0, 0.974); /* Sombra para el efecto de relieve */
